@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bloomify | Flower Matchmaker</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./responsive.css">
+</head>
+
+<body>
+
+    <!-- ===========================
+        NAVBAR START
+============================ -->
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand logo" href="index.html">
+
+                🌸 Bloomify
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+
+                        <a class="nav-link active" href="index.html">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="products.html">
+
+                            Flowers
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="about.html">
+
+                            About
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="contact.html">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+
+                        <a href="#quizSection" class="btn btn-main">
+
+                            Find My Flower
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ===========================
+        HERO START
+============================ -->
+
+    <section class="hero-section">
+
+        <div class="container">
+
+            <div class="row align-items-center min-vh-100">
+
+                <div class="col-lg-6">
+
+                    <span class="hero-badge">
+
+                        🌼 Fresh • Beautiful • Natural
+
+                    </span>
+
+                    <h1 class="hero-title">
+
+                        Discover the Perfect Flower for Every Moment
+
+                    </h1>
+
+                    <p class="hero-text">
+
+                        Whether you're decorating your home, celebrating a birthday,
+                        planning a wedding, or looking for the perfect gift,
+                        Bloomify helps you discover beautiful flowers that match your style and occasion.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#quizSection" class="btn btn-main">
+
+                            Take Flower Quiz
+
+                        </a>
+
+                        <a href="products.html" class="btn btn-outline-main">
+
+                            Explore Flowers
+
+                        </a>
+
+                    </div>
+
+                    <div class="hero-features mt-5">
+
+                        <div class="feature-item">
+
+                            <i class="fa-solid fa-seedling"></i>
+
+                            <span>100+ Flower Types</span>
+
+                        </div>
+
+                        <div class="feature-item">
+
+                            <i class="fa-solid fa-truck-fast"></i>
+
+                            <span>Fast Delivery</span>
+
+                        </div>
+
+                        <div class="feature-item">
+
+                            <i class="fa-solid fa-heart"></i>
+
+                            <span>Fresh Everyday</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 text-center">
+
+                    <img src="./chery.jpg" alt="Beautiful Flowers" class="img-fluid hero-image">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+     PART 1A END
+     PART 1B STARTS HERE
+============================ -->
+
+    <!-- =====================================
+        FLOWER MATCHMAKER START
+====================================== -->
+
+    <section id="quizSection" class="quiz-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-subtitle">
+                    Flower Recommendation
+                </span>
+
+                <h2 class="section-title">
+                    🌷 Flower Matchmaker
+                </h2>
+
+                <p class="section-text">
+
+                    Answer three simple questions and we'll recommend
+                    the perfect flower just for you.
+
+                </p>
+
+            </div>
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8">
+
+                    <div class="card border-0 shadow-lg quiz-card">
+
+                        <div class="card-body p-5">
+
+                            <div class="row">
+
+                                <div class="col-md-4 mb-4">
+
+                                    <label class="form-label">
+
+                                        Where will you keep it?
+
+                                    </label>
+
+                                    <select class="form-select" id="flowerPlace">
+
+                                        <option value="">
+
+                                            Select
+
+                                        </option>
+
+                                        <option value="Indoor">
+
+                                            Indoor
+
+                                        </option>
+
+                                        <option value="Outdoor">
+
+                                            Outdoor
+
+                                        </option>
+
+                                        <option value="Both">
+
+                                            Both
+
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="col-md-4 mb-4">
+
+                                    <label class="form-label">
+
+                                        Maintenance
+
+                                    </label>
+
+                                    <select class="form-select" id="flowerCare">
+
+                                        <option value="">
+
+                                            Select
+
+                                        </option>
+
+                                        <option value="Easy">
+
+                                            Easy
+
+                                        </option>
+
+                                        <option value="Medium">
+
+                                            Medium
+
+                                        </option>
+
+                                        <option value="High">
+
+                                            High
+
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="col-md-4 mb-4">
+
+                                    <label class="form-label">
+
+                                        Fragrance
+
+                                    </label>
+
+                                    <select class="form-select" id="flowerFragrance">
+
+                                        <option value="">
+
+                                            Select
+
+                                        </option>
+
+                                        <option value="Yes">
+
+                                            Yes
+
+                                        </option>
+
+                                        <option value="No">
+
+                                            No
+
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <div class="text-center mt-3">
+
+                                <button id="matchFlowerBtn" class="btn btn-main">
+
+                                    Find My Flower
+
+                                </button>
+
+                            </div>
+
+                            <div id="flowerResult" class="mt-5">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+        FEATURED FLOWERS
+====================================== -->
+
+    <section class="featured-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-subtitle">
+
+                    Best Seller
+
+                </span>
+
+                <h2 class="section-title">
+
+                    🌸 Featured Flowers
+
+                </h2>
+
+                <p>
+
+                    Fresh flowers selected by our customers.
+
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- CARD 1 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="flower-card">
+
+                        <img src="./Red Rose.jpg" class="img-fluid">
+
+                        <div class="flower-content">
+
+                            <h4>Red Rose</h4>
+
+                            <div class="rating">
+
+                                ⭐⭐⭐⭐⭐
+
+                            </div>
+
+                            <h5 class="price">
+
+                                $18.00
+
+                            </h5>
+
+                            <div class="flower-buttons">
+
+                                <button class="btn btn-main">
+
+                                    View Details
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="flower-card">
+
+                        <img src="./Sunflower.jpg" class="img-fluid">
+
+                        <div class="flower-content">
+
+                            <h4>Sunflower</h4>
+
+                            <div class="rating">
+
+                                ⭐⭐⭐⭐⭐
+
+                            </div>
+
+                            <h5 class="price">
+
+                                $15.00
+
+                            </h5>
+
+                            <button class="btn btn-main">
+
+                                View Details
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="flower-card">
+
+                        <img src="./Lavender.jpg" class="img-fluid">
+
+                        <div class="flower-content">
+
+                            <h4>Lavender</h4>
+
+                            <div class="rating">
+
+                                ⭐⭐⭐⭐⭐
+
+                            </div>
+
+                            <h5 class="price">
+
+                                $22.00
+
+                            </h5>
+
+                            <button class="btn btn-main">
+
+                                View Details
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 4 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="flower-card">
+
+                        <img src="./Orchid.jpg" class="img-fluid">
+
+                        <div class="flower-content">
+
+                            <h4>Orchid</h4>
+
+                            <div class="rating">
+
+                                ⭐⭐⭐⭐⭐
+
+                            </div>
+
+                            <h5 class="price">
+
+                                $25.00
+
+                            </h5>
+
+                            <button class="btn btn-main">
+
+                                View Details
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 5 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="flower-card">
+
+                        <img src="./Daisy.jpg" class="img-fluid">
+
+                        <div class="flower-content">
+
+                            <h4>Daisy</h4>
+
+                            <div class="rating">
+
+                                ⭐⭐⭐⭐⭐
+
+                            </div>
+
+                            <h5 class="price">
+
+                                $14.00
+
+                            </h5>
+
+                            <button class="btn btn-main">
+
+                                View Details
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 6 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="flower-card">
+
+                        <img src="./Tulip.jpg" class="img-fluid">
+
+                        <div class="flower-content">
+
+                            <h4>Tulip</h4>
+
+                            <div class="rating">
+
+                                ⭐⭐⭐⭐⭐
+
+                            </div>
+
+                            <h5 class="price">
+
+                                $20.00
+
+                            </h5>
+
+                            <button class="btn btn-main">
+
+                                View Details
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+        END OF PART 1B
+====================================== -->
+
+    <!-- ==========================================
+            FLOWER CATEGORIES START
+=========================================== -->
+
+    <section class="categories-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-subtitle">Browse By Category</span>
+
+                <h2 class="section-title">Flower Collections</h2>
+
+                <p>Choose flowers based on your occasion and style.</p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="category-card">
+
+                        <img src="./Wedding.jpg">
+
+                        <div class="category-overlay">
+
+                            <h4>Wedding</h4>
+
+                            <p>Elegant & Romantic</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="category-card">
+
+                        <img src="./Birthday.jpg">
+
+                        <div class="category-overlay">
+
+                            <h4>Birthday</h4>
+
+                            <p>Colorful Flowers</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="category-card">
+
+                        <img src="./Luxury.jpg">
+
+                        <div class="category-overlay">
+
+                            <h4>Luxury</h4>
+
+                            <p>Premium Collection</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="category-card">
+
+                        <img src="./Indoor Plants.jpg">
+
+                        <div class="category-overlay">
+
+                            <h4>Indoor Plants</h4>
+
+                            <p>Fresh & Green</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- ==========================================
+            FLOWER GALLERY
+=========================================== -->
+
+    <section class="gallery-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-subtitle">
+
+                    Gallery
+
+                </span>
+
+                <h2 class="section-title">
+
+                    Blooming Moments
+
+                </h2>
+
+                <p>
+
+                    Explore our beautiful flower collection.
+
+                </p>
+
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-lg-4">
+
+                    <img class="gallery-img" src="./clourfull img 1.jpg">
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <img class="gallery-img" src="./clourfull img 2.jpg">
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <img class="gallery-img" src="./clourfull img 3.jpg">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <img class="gallery-img" src="./clourfull img 4.jpg">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <img class="gallery-img" src="./clourfull img 5.jpg">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+          END OF PART 1C
+=========================================== -->
+
+
+    <!-- ==========================================
+              WHY CHOOSE US
+=========================================== -->
+
+    <section class="why-section py-5 bg-light">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-subtitle">
+
+                    Why Bloomify
+
+                </span>
+
+                <h2 class="section-title">
+
+                    Why Choose Us?
+
+                </h2>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="feature-box">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        <h4>Fresh Flowers</h4>
+
+                        <p>
+
+                            Handpicked fresh flowers delivered daily.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="feature-box">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <h4>Fast Delivery</h4>
+
+                        <p>
+
+                            Same-day delivery available in selected areas.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="feature-box">
+
+                        <i class="fa-solid fa-award"></i>
+
+                        <h4>Premium Quality</h4>
+
+                        <p>
+
+                            Only premium flowers from trusted growers.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="feature-box">
+
+                        <i class="fa-solid fa-headset"></i>
+
+                        <h4>24/7 Support</h4>
+
+                        <p>
+
+                            Friendly customer support anytime.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            FLOWER CARE GUIDE
+=========================================== -->
+
+    <section class="care-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-subtitle">
+
+                    Flower Care
+
+                </span>
+
+                <h2 class="section-title">
+
+                    Keep Your Flowers Fresh
+
+                </h2>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+
+                    <div class="care-card">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                        <h4>Water Daily</h4>
+
+                        <p>
+
+                            Keep soil moist but never overwater.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="care-card">
+
+                        <i class="fa-solid fa-sun"></i>
+
+                        <h4>Sunlight</h4>
+
+                        <p>
+
+                            Provide enough indirect sunlight.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="care-card">
+
+                        <i class="fa-solid fa-seedling"></i>
+
+                        <h4>Healthy Soil</h4>
+
+                        <p>
+
+                            Use nutrient-rich soil for healthy growth.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="care-card">
+
+                        <i class="fa-solid fa-scissors"></i>
+
+                        <h4>Trim Leaves</h4>
+
+                        <p>
+
+                            Remove dry leaves regularly.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+          END OF PART 1C
+=========================================== -->
+
+    <!--=========================
+        FOOTER
+==========================-->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <div class="col-lg-4">
+
+                    <h3 class="footer-logo">
+
+                        🌸 Bloomify
+
+                    </h3>
+
+                    <p>
+
+                        Bloomify is dedicated to delivering fresh, premium-quality flowers
+                        that brighten every celebration and create lasting memories.
+
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+
+                        <li><a href="index.html">Home</a></li>
+
+                        <li><a href="products.html">Flowers</a></li>
+
+                        <li><a href="about.html">About</a></li>
+
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h5>Follow Us</h5>
+
+                    <div class="social-icons">
+
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+
+                    </div>
+
+                    <p class="mt-4">
+
+                        Email: info@bloomify.com<br>
+
+                        Phone: +880 1234-567890
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+
+                <p class="mb-0">
+
+                    © 2026 <strong>Bloomify</strong>. All Rights Reserved.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+    <script src="./script.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
